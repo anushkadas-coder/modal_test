@@ -1,4 +1,4 @@
-# modal-test
+# modal_test
 Testing [modal.com](https://modal.com).
 
 Working with the Hugging Face batch inference example (so far): https://modal.com/docs/guide/ex/batch_inference_using_huggingface 
